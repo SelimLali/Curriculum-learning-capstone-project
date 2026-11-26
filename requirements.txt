@@ -1,0 +1,26 @@
+# Python 3.10+ and a CUDA GPU (4-bit loading needs bitsandbytes on Linux)
+torch>=2.1
+transformers>=4.42.0
+accelerate>=0.33.0
+peft>=0.12.0
+bitsandbytes>=0.43.0
+datasets>=2.20.0
+huggingface_hub
+sentencepiece
+protobuf
+
+# Data handling and plots
+pandas>=2.2.0
+pyarrow>=16.0.0
+numpy
+tqdm>=4.66.0
+matplotlib
+
+# Difficulty features
+wordfreq>=3.1.1
+sentence-transformers>=3.0.0
+
+# Metrics (the [ja] extra installs MeCab for Japanese BLEU tokenization)
+sacrebleu[ja]>=2.4.0
+unbabel-comet>=2.0.0
+bert-score
