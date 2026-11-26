@@ -1,0 +1,7 @@
+model,n,empty_rate,exact_source_copy_rate,target_script_ok_rate,refusal_rate,degenerate_rate
+Qwen/Qwen3-0.6B-Base,1996,0.000,0.000,0.980,0.004,0.009
+Qwen/Qwen3-1.7B-Base,1996,0.000,0.000,0.995,0.010,0.000
+google/gemma-3-270m,1996,0.000,0.001,0.773,0.015,0.047
+google/gemma-3-1b-pt,1996,0.006,0.001,0.902,0.057,0.030
+meta-llama/Llama-3.2-1B,1996,0.000,0.000,0.922,0.016,0.016
+meta-llama/Llama-3.2-3B,1996,0.000,0.000,0.928,0.017,0.012

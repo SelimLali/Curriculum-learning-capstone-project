@@ -1,0 +1,7 @@
+model,bleu,chrf2,ter,comet,cometkiwi
+facebook/m2m100_418M,8.54,10.66,111.84,0.659,0.521
+facebook/m2m100_1.2B,9.81,11.51,107.68,0.684,0.534
+facebook/nllb-200-distilled-600M,8.32,10.90,111.19,0.704,0.569
+facebook/nllb-200-1.3B,9.12,11.74,120.49,0.723,0.582
+facebook/seamless-m4t-v2-large,7.28,9.16,120.69,0.663,0.537
+google/madlad400-3b-mt,11.91,11.89,105.74,0.744,0.619

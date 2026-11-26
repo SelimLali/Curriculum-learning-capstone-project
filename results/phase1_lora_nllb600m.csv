@@ -1,0 +1,5 @@
+system,bleu,chrf2,ter,comet,cometkiwi
+zero-shot,8.32,10.90,111.19,0.704,0.569
+lora_easy_to_hard,7.88,13.90,134.85,0.685,0.577
+lora_random,7.90,13.68,131.77,0.684,0.575
+lora_hard_to_easy,7.87,13.74,131.65,0.686,0.577

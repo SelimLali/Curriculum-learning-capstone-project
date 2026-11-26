@@ -1,0 +1,7 @@
+,src_ws_len,punct_density_src,digit_density_src,ttr_src,avg_zipf_src,emb_sim
+src_ws_len,1.0,-0.167,-0.189,-0.632,0.281,-0.002
+punct_density_src,-0.167,1.0,0.3,0.064,-0.389,-0.014
+digit_density_src,-0.189,0.3,1.0,0.1,-0.581,0.169
+ttr_src,-0.632,0.064,0.1,1.0,-0.124,0.002
+avg_zipf_src,0.281,-0.389,-0.581,-0.124,1.0,-0.183
+emb_sim,-0.002,-0.014,0.169,0.002,-0.183,1.0

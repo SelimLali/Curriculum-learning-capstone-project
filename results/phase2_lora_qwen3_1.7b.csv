@@ -1,0 +1,4 @@
+system,bleu,chrf2,ter,comet,cometkiwi,bertscore_f1
+zero-shot,6.716,8.775,101.02,0.694,0.571,0.724
+lora_random,7.230,9.481,110.17,0.695,0.558,0.741
+lora_easy_to_hard,7.012,10.167,118.83,0.679,0.553,0.746
